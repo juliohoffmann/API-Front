@@ -204,7 +204,8 @@ const Transactions = () => {
                         <div 
                         className="w-2 h-2 mr-2 rounded-full" 
                         style={{ backgroundColor: transaction.category.color }}
-                        aria-hidden="true" 
+                        aria-label={`Cor da categoria: ${transaction.category.color}`}
+                        role="img"
                         />
                         <span className="text-sm text-gray-400">{transaction.category.name}</span>
                       </div>
